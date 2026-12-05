@@ -1,0 +1,39 @@
+{
+  "name": "bep20-mint-free-scanner",
+  "version": "1.0.0",
+  "description": "BSC Mint / MintFree Screener (BEP20 + AgentID Registry Gated)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "scan": "tsx src/index.ts scan",
+    "screen": "tsx src/index.ts screen",
+    "recheck": "tsx src/index.ts recheck",
+    "report": "tsx src/index.ts report",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "bsc",
+    "bep20",
+    "screener",
+    "agentid",
+    "space-id",
+    "mint-free"
+  ],
+  "dependencies": {
+    "@solidity-parser/parser": "^0.20.2",
+    "colorette": "^2.0.20",
+    "commander": "^15.0.0",
+    "dotenv": "^18.0.9",
+    "viem": "^2.57.14",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.5"
+  }
+}
